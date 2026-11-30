@@ -76,7 +76,6 @@ const Skills = () => {
             <img className="w-20 mx-auto" src={GitHub} alt="HTML icon" />
             <p className="my-4">GITHUB</p>
           </div>
-          <h1>Automation</h1>
         </div>
       </div>
     </div>
