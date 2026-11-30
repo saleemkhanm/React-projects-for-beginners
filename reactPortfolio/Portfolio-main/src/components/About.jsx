@@ -28,9 +28,10 @@ const About = () => {
               for clients ranging from individuals and small-businesses all the
               way to large enterprise corporations. What would you do if you had
               a software expert available at your fingertips?</p>
+              <h4>now i want to shift ai engering</h4>
           </div>
         </div>
-      </div>
+      </div>  
     </div>
   );
 };
